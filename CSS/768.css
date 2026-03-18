@@ -1,0 +1,225 @@
+@media screen and (max-width: 768px){
+
+.header__button,
+.header__nav,
+.main__section2-completed_projects-right,
+.our_clients,
+.footer-bottom,
+.application_for_a_specialist,
+.image_hall,
+.clients {
+  display: none;
+ }      
+
+.header {
+ position: fixed;
+ width: 100%;
+ top: 0;
+ left: 0;
+ z-index: 2;
+}
+
+.header__box {
+ justify-content: space-between;
+ align-items: center;
+ margin: 0;
+ padding-left: 18px;
+ padding-right: 56px;
+ padding-top: 35px;
+ padding-bottom: 24px; 
+}
+
+.header__logo {
+ margin: 0;
+ padding: 0; 
+ margin-left: 20px;
+}
+
+.link{
+ display: block;
+ margin: 0;
+ text-decoration: none;
+ color:rgba(255, 255, 255, 1);
+ margin-left: 250px;
+}
+
+.main__section1{
+ height: 476px;
+ margin-top: 57px;
+ margin-left: auto;
+ margin-right: auto;
+ background-image: url(../images/dining_table.jpg);
+ background-size: cover;
+}
+
+.main__section1-turnkey_repair{
+   max-width: 375px;
+        padding-top: 85px;
+}
+
+.main__section1-headline{
+   width: 375px;
+        padding-top: 0;
+        margin-bottom: 16px;
+        font-size: 23px;
+        line-height: 132.83%;
+}
+
+.main__section1-text{
+  max-width: 375px;
+        margin-top: 0;
+
+        font-size: 14px;
+        line-height: 135.84%;
+}
+
+.main-button1{
+  width: 375px;
+        height: 51px;
+        margin-bottom: 26px;
+}
+
+.main-button2{
+   width: 375px;
+        height: 51px;
+}
+
+.main__section2{
+   padding-top: 36px;
+        padding-bottom: 0;
+}
+
+.main__section2-container{
+  max-width: 375px;
+}
+
+.main__section2-completed_projects-container{
+  width: 375px;
+        padding-bottom: 0;
+        flex-wrap: nowrap;
+}
+
+.main__section2-completed_projects{
+   margin-left: auto;
+        margin-right: auto;
+        margin-bottom: 22px;
+        width: 253px;
+        font-size: 22px;
+        line-height: 138.6%;
+        text-align: center;
+}
+
+.main__section2-completed_projects-text{
+   width: 311px;
+        margin-top: 0;
+        margin-left: auto;
+        margin-right: auto;
+        margin-bottom: 60px;
+
+        font-size: 11px;
+        line-height: 158.48%;
+        text-align: center;
+}
+
+.online-control{
+  background-color:rgba(19,19,19,1);
+}
+
+.online-control-container2{
+  max-width: 340px;
+}
+
+.online-control-text-video_surveillance{
+    width: 340px;
+        margin-bottom: 27px;
+
+        font-size: 11px;
+        line-height: 169.8%;
+        color: rgba(255, 255, 255, 1);
+}
+
+.online-control-form{
+  display: flex;
+   flex-direction: column;
+        align-items: flex-start;
+        width: 340px;
+      margin-bottom: 28px;  
+}
+
+.section2-form-title{
+   padding-top: 6px;
+
+        font-size: 13px;
+        line-height: 21px;
+        color: rgba(255, 255, 255, 0.5);
+}
+
+.section2-form-info{
+   width: 340px;
+        padding-top: 7px;
+        padding-bottom: 8px;
+        margin-bottom: 27px;
+       
+        background: transparent;
+        border-bottom: 1px solid #FFFFFF;
+
+        font-family: 'Nunito Sans';
+        font-style: normal;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 138.72%;
+        color: rgba(255, 255, 255, 1);
+}
+
+.section2-form-info::placeholder{
+   font-size: 14px;
+        line-height: 138.72%;
+color: rgba(255, 255, 255, 1);
+}
+
+.section2-checkbox{
+  margin-bottom: 63px;
+}
+
+.section2-label-text{
+  color: rgba(255, 255, 255, 1);
+}
+
+.section2-form-button{
+  width: 340px;    
+}
+
+.types_of_repair{
+  max-width: 375px;
+  margin-left: 0;
+  margin-right: 0;
+margin-top: -69px;      
+}
+
+.widget-headline-types{
+
+        margin-bottom: 40px;
+        font-size: 22px;
+        line-height: 138.6%;
+}
+
+.widget-image_grope1{
+  margin-top: -17px;
+}
+
+.types_of_repair-design{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+        gap: 170px;
+        margin-top: 0; 
+}
+
+.footer-top{
+  height: auto;
+        background-image: none;
+       background-color:rgba(19,19,19,1);
+}
+}
+

@@ -1,0 +1,1142 @@
+* {
+  padding: 0;
+  margin: 0;
+  border: 0;
+  box-sizing: border-box;
+}
+
+ul,
+li {
+  list-style: none;
+}
+
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+}  
+
+a {
+  text-decoration: none;
+}
+
+/* header */
+
+.container {
+  max-width: 1440px; 
+  margin: auto;
+}
+
+.header {
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-transform: uppercase;   
+  background-color: rgb(19,19,19,1);
+  height: 83px;
+}
+
+.header__box {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;  
+  flex-wrap: nowrap;
+}
+
+.header__logo {
+  margin: 37px 95.47px 36px 92px;
+  color: rgba(227,184,115,1);
+  display: flex;
+  flex-wrap: nowrap;
+}
+
+.header__nav-list {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: nowrap;  
+}
+
+.header__nav-item {
+  margin-right: 47.09px;  
+}
+
+.header__nav-item a {
+  color: rgba(255,255,255,1);
+  text-decoration: none;
+}
+
+.header__nav-item a:hover {
+  color: rgba(227,184,115,1); 
+}
+
+.link {
+  color: rgba(227,184,115,1); 
+  margin: 0 45px 0 67.36px; 
+}
+
+.header__button {
+  background: none;
+  cursor: pointer;
+}
+
+.header__button:active {
+  background-color: rgba(227,184,115,1);
+  transition: background-color 0.3s ease;
+}
+
+/* main */
+/* Step 1 */
+
+.main__section1{
+  position: relative;
+  height: 707px;
+  width: 100%;
+  background-image: url(../images/dining_table.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  font-family: 'Nunito Sans', sans-serif;
+  font-style: normal;
+  font-weight: 400;
+} 
+
+.main__section1-turnkey_repair{
+  max-width: 1171px;
+  margin-right: auto;
+  margin-left: auto;
+  padding-top: 194px;
+  position: relative;
+  z-index: 1;
+}
+
+.main__section1-headline {
+  font-family: "Yeseva One";
+  font-size: 40px;
+  font-weight: 400;
+  text-transform: uppercase; 
+  color: rgba(255,255,255,1);
+}
+
+.main__section1-headline span {
+  color: rgba(227,184,115,1); 
+}
+
+.main__section1-text{
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 164%;
+  letter-spacing: 0%;
+  color: rgba(255,255,255,1);
+  margin-top: 19px;
+}
+
+.main__button-group {
+  display: inline-block;
+  flex-direction: row;
+  margin-top: 41px;
+}
+
+.main-button1 {
+  padding: 19px 42px 20.65px 41px;
+  background-color: rgba(227,184,115,1);
+  color: rgba(255,255,255,1);
+  font-family: "Nunito Sans", sans-serif;
+  text-transform: uppercase; 
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  border-radius: 2px;
+  width: 207px;
+  height: 51px;
+  margin-right: 20px;
+  cursor: pointer;
+}
+
+.main-button2 {
+  padding: 19.09px 23px 20.57px 22px;
+  background-color: transparent;
+  color: rgba(255,255,255,1);
+  font-family: "Nunito Sans", sans-serif;
+  text-transform: uppercase; 
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  border: solid white 1px;
+  border-radius: 2px;
+  width: 207px;
+  height: 50.5px;
+  cursor: pointer;
+}
+
+.main-button1:active {
+  background-color: rgba(227,184,115,0.3);
+  transition: background-color 0.3s ease;
+}
+
+.main-button2:active {
+  background-color: rgba(255,255,255,1);;
+  transition: all 0.3s ease;
+}
+
+/* Step 2 */
+
+.main__section2{
+  background-color: rgba(19,19,19,1);
+  height: 1074px;
+}
+
+.main__section2-container{
+  display: flex;
+  flex-direction: row;
+  max-width: 1171px;
+  margin-right: auto;
+  margin-left: auto;
+  gap: 50px;
+}
+
+.main__section2-completed_projects-container{
+  padding-top: 176.36px;
+}
+
+.main__section2-choice{
+  display: flex;
+  flex-direction: row;
+  gap: 80px;
+}
+
+.main__section2-completed_projects{
+  font-family: "Yeseva One";
+  font-size: 27px;
+  font-weight: 400;
+  line-height: 139%;
+  letter-spacing: -7%;
+  text-transform: uppercase;
+  color: rgba(227,184,115,1);
+  margin-bottom: 34px;
+}
+
+.main__section2-completed_projects-text{
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 191%;
+  letter-spacing: 0%;
+  color: rgba(255,255,255,1);
+  margin-bottom: 42px;
+  width: 442px;
+}
+
+.main__section2-choice-left{
+  color: rgba(255,255,255,1);
+  margin-right: 30px;
+}
+
+.main__section2-choice-right{
+  color: rgba(255,255,255,1);
+}
+
+.main__section2-choice-headline{
+  font-family: "Yeseva One";
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 139%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+  color: rgba(227,184,115,1);
+  margin-bottom: 9px;
+}
+
+.main__section2-choice-list{
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 164%;
+  letter-spacing: 0%;
+}
+
+.main__section2-choice-left{
+  display: flex;
+  flex-direction: column;
+  gap: 34px;
+}
+
+.main__section2-choice-right{
+  display: flex;
+  flex-direction: column;
+  gap: 46px;
+}
+
+.main__section2-completed_projects-right{
+  padding-top: 107px;
+}
+
+.main__section2-nav-list{
+  display: flex;
+  flex-direction: row;
+  font-family: "Yeseva One";
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 139%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+  margin-bottom: 53.04px;
+}
+
+.main__section2-nav-item{
+  margin-right: 60.5px;
+}
+
+.main__section2-nav-item a{
+  color: rgba(255,255,255,0.3);
+  text-decoration: none;
+}
+
+.main__section2-nav-item a:hover{
+  color: rgba(227,184,115,1);
+  text-decoration: underline;
+}
+
+.online-control-container1{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 817px;
+  margin-right: auto;
+  margin-left: auto;
+  position: relative;
+  margin-top: -280px;
+}
+
+.widget{
+  font-family: "Yeseva One";
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 139%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+  color: rgba(255,255,255,1);
+  margin-bottom: 12px;
+}
+
+.widget-image_grope1{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.main__section2-subsection3-image-gallery{
+  position: relative;
+}
+
+.main__section2-subsection3-image-icon{
+  position: absolute;
+  margin-top: -300px;
+  margin-left: 330px;
+  z-index: 1;
+}
+
+.online-control-container2{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 817px;
+  margin-right: auto;
+  margin-left: auto;
+  position: relative;
+}
+
+.online-control__images-strip{
+  margin-bottom: 34.46px;
+}
+
+.online-control-text-video_surveillance{
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  margin-top: 34.46px;
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 204.9999999997%;
+  letter-spacing: 0%; 
+}
+
+.online-control-form{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  margin-top: 95.1px;
+}
+
+.section2-form-title{
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 164%;
+  letter-spacing: 0%;
+  color: rgba(54,54,54,0.5);
+}
+
+.section2-form-info{
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 164%;
+  letter-spacing: 0%;
+  border: solid rgba(54,54,54,0.3) 1px;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  width: 231px;
+  margin-right: 30px;
+  margin-bottom: 33.24px;
+}
+
+.section2-form-info::placeholder{
+  color: rgba(54,54,54,1);
+  opacity: 1; 
+} 
+
+.section2-form-button{
+  width: 200px;
+  height: 51px;
+  margin-left: 49px;
+  color: rgba(255,255,255,1);
+  background-color: rgba(227,184,115,1);
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 204.9999999997%;
+  letter-spacing: 0%; 
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.section2-form-button:active{
+  background-color: rgba(227,184,115,0.3);
+  transition: background-color 0.3s ease;
+}
+
+.section2-label{
+  cursor: pointer;
+}
+
+.section2-label-checkbox{
+  display: none;
+}
+
+.section2-label-fake{
+  display: inline-flex;
+  width: 18px;
+  height: 18px;
+  background: rgba(227, 184, 115, 1);
+  color: rgba(255,255,255,1);
+  justify-content: center;
+}
+
+.section2-label-fake::before {
+  content:"\2714";
+  opacity: 0;
+  transition: .2s;
+}
+
+.section2-label-checkbox:checked + .section2-label-fake::before { 
+  opacity: 1;
+}
+
+.section2-label-text{
+font-family: Nunito Sans;
+font-weight: 400;
+font-size: 14px;
+line-height: 164%;
+letter-spacing: 0%;
+color: rgba(24, 24, 24, 1);
+}
+
+
+.widget-headline-types{
+ font-family: Yeseva One;
+ font-weight: 400;
+ font-size: 20px;
+ line-height: 139%;
+ letter-spacing: 0%;
+ text-align: center;
+ text-transform: uppercase;
+ color: rgba(24, 24, 24, 1);
+ margin-top: 147.85px;
+}
+
+.types_of_repair-design{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  max-width: 1171px;
+  margin-right: auto;
+  margin-left: auto;
+  margin-top: 31px;
+  gap: 30px;
+}
+
+.images-design{
+  position: relative; 
+}
+
+.types_of_repair-text{
+  font-family: "Yeseva One";
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 139%;
+  letter-spacing: 0%;
+  color: rgba(54,54,54,1);
+  margin: 25px 68px 0 34px;
+  margin-bottom: 13px;
+}
+
+.types_of_repair-design-item{
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 204.9999999997%;
+  letter-spacing: 0%; 
+  color: rgba(149,149,149,1);
+  margin-left: 34px;
+}
+
+.types_of_repair-design-list li  {
+  list-style-type: disc;
+}
+
+.design-box{
+  position: absolute;
+  width: 330px;
+  height: 286px;
+  background-color: rgba(255,255,255,1);
+  box-shadow: 10px 10px 20px 0px rgba(0, 0, 0, 0.03);
+  margin-top: -135px;
+  margin-left: 30px;
+}
+
+.types_of_repair-price{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 228px;
+  height: 54px;
+  background-color: rgba(227,184,115,1);
+  margin-left: 32px;
+  margin-top: 120px;
+  position: absolute;
+  cursor: pointer;
+}
+
+
+.types_of_repair-price-text{
+  font-family: "Yeseva One";
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 139%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+  color: rgba(255,255,255,1);
+}
+
+/* Step 3 */
+
+.application_for_a_specialist{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+  max-width: 1440px;
+  height: 725.44px;
+  margin-right: auto;
+  margin-left: auto;
+  margin-top: 124px;
+  position: relative;
+  background-image: url(../images/Frame1.png);
+  background-repeat: no-repeat;
+  background-position: left bottom;
+  width: 100%;
+  padding-top: 200px;
+  padding-bottom: 30px;
+}
+
+.specialist-item-number{
+  width: 41.76px;
+  height: 41.76px;
+  background-color: rgba(227,184,115,1);
+  color: rgba(255,255,255,1);
+  font-family: "Yeseva One";
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 139%;
+  letter-spacing: 0%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 102.03px;
+  border-radius: 100%;
+  box-shadow: 0px 5px 15px 0px rgba(227, 184, 115, 0.15);
+}
+
+.specialist-consultation-list{
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  gap: 21px;
+}
+
+.specialist-consultation-item{
+  margin-left: 12.14px;
+  padding-top: 8px; 
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: rgba(54,54,54.1) ; 
+}
+
+.specialist{
+  padding-top: 60px;
+  padding-left: 185px;
+}
+
+.bid{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  width: 506px;
+  height: 509px;
+  background-color: rgba(19,19,19,1);
+  margin-left: 185px;
+}
+
+.bid-title{
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 143%;
+  letter-spacing: 0%;
+  color: rgba(255,255,255,1);
+  padding-top: 28px;
+  text-align: center;
+}
+
+.bid-form{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-top: -40px;
+  margin-left: -5px;  
+}
+
+.bid-form-title{
+  margin-bottom: 7px;
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 164%;
+  letter-spacing: 0%;
+  color: rgba(255,255,255,0.5);
+}
+
+.bid-form-info{
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 164%;
+  letter-spacing: 0%;
+  margin-bottom: 48px;
+  border: solid rgba(255,255,255,0.15) 1px;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  width: 408px;
+  background-color: transparent;
+}
+
+.bid-form-info::placeholder{
+  color: rgba(255, 255, 255, 1);
+}
+
+.bid-checkbox{
+  margin-top: -35px;
+}
+
+.bid-label{
+  cursor: pointer;
+}
+
+.bid-label-checkbox{
+  display: none;
+}
+
+.bid-fake{
+  display: inline-flex;
+  width: 18px;
+  height: 18px;
+  background: rgba(227, 184, 115, 1);
+  color: rgba(255,255,255,1);
+  justify-content: center;
+}
+
+.bid-fake::before{
+  content:"\2714";
+  opacity: 0;
+  transition: .2s;
+}
+
+.bid-label-checkbox:checked + .bid-fake::before{
+  opacity: 1;
+} 
+
+.bid-text {
+font-family: Nunito Sans;
+font-weight: 400;
+font-size: 14px;
+line-height: 164%;
+letter-spacing: 0%;
+color: rgba(255, 255, 255, 1);
+
+}
+
+.bid-form-button{
+  margin: 45px 0 20px 190px;
+}
+
+.bid-button{
+  width: 213px;
+  height: 51px;
+  background: rgba(227, 184, 115, 1);
+  color: rgba(255, 255, 255, 1);
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 164%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+}
+
+.discount{
+  display: flex;
+  flex-direction: row;
+  max-width: 800px;
+  margin-right: 20px;
+  margin-left: auto;
+  margin-top: 35x;
+}
+
+.discount-text{
+  padding-top: 20px;
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 143%;
+  letter-spacing: 0%;
+  color: rgba(227, 184, 115, 1);
+}
+
+.fantasies-wrapper{
+  padding-top: 115px;
+  height: 864px;
+  background-image: url(../images/hall_dark.png);
+  background-size: cover;
+  margin-top: 242.09px;
+}
+
+.fantasies-wrapper-container{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  max-width: 1440px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.image_hall-fantasies{
+  padding-right: 77px;
+}
+
+.image_hall-fantasies-title{
+  font-family: "Yeseva One";
+  font-size: 27px;
+  font-weight: 400;
+  line-height: 139%;
+  letter-spacing: 0%;
+  color: rgba(227, 184, 115, 1);
+  text-transform: uppercase;
+  margin-bottom: 47px;
+}
+
+.image_hall-list{
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.image_hall-item{
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 191%;
+  letter-spacing: 0%;
+}
+
+.image_hall-item a{
+  color: rgba(255, 255, 255, 1)
+}
+
+.image_hall-item a:hover {
+  color: rgba(227, 184, 115, 1);
+}
+
+.image_hall-gallery_left{
+  display: flex;
+  flex-direction: column;
+  gap: 39.53px;
+  margin-right: 43.19px;
+  margin-left: 320px;
+  margin-top: -160px;
+}
+
+.image_hall-gallery_right{
+  display: flex;
+  flex-direction: column;
+  gap: 39.53px;
+  margin-top: -230px;
+}
+
+.clients{
+  margin-top: 120px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.widget-our_clients{
+  font-family: "Yeseva One";
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 139%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+  margin-bottom: 13.22px;
+}
+
+.our_clients-text{
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 164%;
+  letter-spacing: 0%;
+  margin-bottom: 39px;
+  text-align: center;
+  margin-bottom: 39px;
+  margin-top: 20px;
+}
+
+.reviews{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  max-width: 1171px;
+  margin-left: auto;
+  margin-right: auto;
+  gap: 54px;
+}
+
+.reviews-client{
+  width: 376px;
+  height: 428px;
+  background: rgba(255, 255, 255, 1);
+  box-shadow: 0px 10px 50px 0px rgba(0, 0, 0, 0.04);
+}
+
+.reviews-photo_name{
+  display: flex;
+  flex-direction: row;
+  margin: 24px 28px 24px 20px;
+  gap: 20px;
+}
+
+.reviews-photo img{
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.reviews-name{
+  padding-top: 20px;
+  font-family: "Yeseva One";
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 127%;
+  letter-spacing: 0%;
+  color: rgba(24, 24, 24, 1);
+}
+
+.reviews-text{
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 180%;
+  letter-spacing: 0%;
+  padding-left: 20px;
+  color: rgba(149, 149, 149, 1);
+}
+
+.reviews-name_footage{
+  margin-top: 30px;
+}
+
+.images_grope-bild{
+  display: flex;
+  flex-direction: row;
+  position: relative;
+  margin-top: -300px;
+  max-width: 1171px;
+  margin-left: 200px;
+  margin-right: auto;
+}
+
+.questions{
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: -235px;
+}
+
+.questions-box{
+  position: absolute;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-items: center;
+  width: 883px;
+  height: 445.32px;
+  background-color: rgba(19,19,19,1);
+  margin-left: -45px;
+}
+
+.questions-widget{
+  font-family: "Yeseva One";
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 139%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 1);
+  padding-top: 45px;
+}
+
+.questions-form{
+  display: flex;
+  flex-direction: row;
+  gap: 50px;
+  margin-top: 30px;
+}
+
+.questions-form1{
+  font-family: Nunito Sans;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 164%;
+  letter-spacing: 0%;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.questions-form-info{
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 164%;
+  letter-spacing: 0%;
+  margin-bottom: 48px;
+  border: solid rgba(255,255,255,0.15) 1px;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  width: 231px;
+  background-color: transparent;
+}
+
+.questions-form-info::placeholder{
+  color: rgba(255, 255, 255, 1);
+}
+
+.questions-form-info1{
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 164%;
+  letter-spacing: 0%;
+  margin-bottom: 48px;
+  border: solid rgba(255,255,255,0.15) 1px;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  width: 516.82px;
+  background-color: transparent;
+} 
+
+.questions-form-info1::placeholder{
+  color: rgba(255, 255, 255, 1);
+}
+
+.questions-label{
+  cursor: pointer;
+}
+
+.input-questions-checkbox{
+  display: none;
+}
+
+.questions-fake{
+  display: inline-flex;
+  width: 18px;
+  height: 18px;
+  background: rgba(227, 184, 115, 1);
+  color: rgba(255,255,255,1);
+  justify-content: center;
+}
+
+.questions-fake::before{
+  content:"\2714";
+  opacity: 0;
+  transition: .2s;
+}
+
+.input-questions-checkbox + .questions-fake::before{
+  opacity: 1;
+}
+
+.questions-text{
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 164%;
+  letter-spacing: 0%;
+  margin-top: 5px;
+  color: rgba(255, 255, 255, 1);
+}
+
+.questions-form-button{
+  width: 213px;
+  height: 51px;
+  background: rgba(227, 184, 115, 1);
+  color: rgba(255, 255, 255, 1);
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 164%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+  margin-top: 40px;
+}
+
+
+.footer-top {
+  background-image: url(../images/building.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: rgba(19,19,19,1);
+  width: 100%;
+  height: 953.9px; 
+}
+
+.footer-top-adress {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: rgba(227, 184, 115, 1);
+  margin-top: 230px;
+  padding-top: 260px;
+}
+
+.footer-top-text {
+  font-family: "Yeseva One";
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 139%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+  color: rgba(227, 184, 115, 1);
+  text-align: center;
+  margin-bottom: 26px;
+}
+
+.footer-top-network{
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  margin-bottom: 43.29px;
+}
+
+.footer-bottom {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+  height: 133px;
+  background-color: rgba(19,19,19,1);
+  margin-top: px;
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+}
+
+.footer__nav-list {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 47.09px;
+}
+
+.footer__logo {
+  color: rgba(227, 184, 115, 1);
+}
+
+.footer__nav-item a {
+  color: rgba(255,255,255,1);
+  text-decoration: none;
+}
+
+.footer__nav-item a:hover {
+  color: rgba(227,184,115,1); 
+}
+
+.footer__button {
+  background: none;
+  cursor: pointer;
+}
+
+.footer__button:active {
+  background-color: rgba(227,184,115,1);
+  transition: background-color 0.3s ease;
+}
